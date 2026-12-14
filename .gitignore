@@ -11,4 +11,8 @@ local.properties
 .externalNativeBuild/
 captures/
 *.jks
+<<<<<<< HEAD
 *.keystore
+=======
+*.keystore
+>>>>>>> 811d4a97451cd0ac4da743341da3f7f67e86d2b3
